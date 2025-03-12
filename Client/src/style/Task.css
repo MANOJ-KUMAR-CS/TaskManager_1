@@ -1,0 +1,174 @@
+.search{
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    margin-top: 50px;
+    height:40px;
+    text-align: center;
+    border: 2px solid rgb(70, 70, 70);
+    border-radius: 15px;
+    padding: 0 5px;
+}
+.search input{
+    width: 97%;
+    border: none;
+    border-radius: 10px;
+    height: 100%;
+    padding: 0 20px;
+    font-size: 1.2rem;
+}
+.search:focus-within{
+    border: 2px solid blueviolet;
+}
+.search input:focus{
+    outline: none;
+}
+h1{
+    margin: 20px;
+    text-align: center;
+}
+.tasklist{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content:space-around;
+    row-gap: 50px;
+    column-gap: 10px;
+    min-height: 55vh;
+}
+.tasklist .task, .tasklist .update{
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    position: relative;
+    min-width: 400px;
+    height: 40vh;
+    column-gap: 5px;
+    row-gap:15px;
+}
+.loading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55vh;
+}
+.tasklist .task .ok , .tasklist .task .notok,
+.tasklist .update .ok , .tasklist .update .notok{
+    position: absolute;
+    text-align: center;
+    width: 100px;
+    border-radius: 20px;
+    color: white;
+    padding: 2px;
+    top: 20px;
+    left: 70%;
+}
+.tasklist .task .ok,.tasklist .update .ok{
+    background-color: green;
+}
+.tasklist .task .notok,.tasklist .update .notok{
+    background-color: red;
+}
+.tasklist .task .details {
+    width: 90%;
+    max-width: 90%;
+    word-wrap: break-word;
+    text-align: center;
+    overflow-wrap: break-word;
+    
+}
+.tasklist .task .taskbutton{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+}
+.tasklist .task .taskbutton button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(111, 35, 182);
+    transition: 0.5s ease-in;
+    width: 100px;
+}
+.tasklist .task .taskbutton button:hover ,.tasklist .update .btn button:hover{
+    background-color: rgb(132, 0, 255);
+}
+
+.tasklist .update .title{
+    font-size: 1.5rem;
+    font-weight: 500;
+    border: none;
+    background: transparent;
+    width: 100%;
+    outline: none;
+    text-align: center;
+}
+.tasklist .update .date{
+    border: none;
+    background: transparent;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border: none;
+    background: transparent;
+    width:90%;
+    outline: none;
+    text-align: center;
+}
+.tasklist .update input:focus , .tasklist .update textarea:focus{
+    outline: none;
+}
+.tasklist .update textarea{
+    border: none;
+    text-align: center;
+    background-color: transparent;
+    font-size: 16px;
+    height: 50px;
+    width: 300px;
+}
+.tasklist .update .btn{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    column-gap: 20px;
+    
+}
+.tasklist .update .btn button{
+    width: 120px;
+    height: 60px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    background-color: blueviolet;
+    transition: 0.5s ease-in;
+}
+@media (max-width:700px){
+    .search{
+        width: 80%;
+        min-width: 290px;
+    }
+    .search input{
+        width: 93%;
+        font-size: medium;
+    }
+}

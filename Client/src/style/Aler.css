@@ -1,0 +1,115 @@
+.alert {
+    position: fixed;
+    /* Use fixed instead of relative if it should stay visible */
+    top: 100px;
+    /* Added px */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centers it properly */
+    width: 400px;
+    height: 20vh;
+    background-color: cornflowerblue;
+    color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    font-size: 18px;
+    font-weight: bold;
+}.alert {
+    position: fixed;
+    /* Use fixed instead of relative if it should stay visible */
+    top: 100px;
+    /* Added px */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centers it properly */
+    width: 400px;
+    height: 20vh;
+    background-color: .alert {
+            position: fixed;
+            /* Use fixed instead of relative if it should stay visible */
+            top: 100px;
+            /* Added px.alert {
+                    position: fixed;
+                    /* Use fixed instead of relative if it should stay visible */
+                    top: 100px;
+                    /* Added px */
+                    left: 50%;
+                    transform: translateX(-50%);
+                    /* Centers it properly */
+                    width: 400px;
+                    height: 20vh;
+                    background-color: cornflowerblue;
+                    color: brown;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 8px;
+                    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+                    font-size: 18px;
+                    font-weight: bold;
+                }.alert {
+                    position: fixed;
+                    /* Use fixed instead of relative if it should stay visible */
+                    top: 100px;
+                    /* Added px */
+                    left: 50%;
+                    transform: translateX(-50%);
+                    /* Centers it properly */
+                    width: 400px;
+                    height: 20vh;
+                    background-color: cornflowerblue;
+                    color: brown;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 8px;
+                    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+                    font-size: 18px;
+                    font-weight: bold;
+                } */
+            left: 50%;
+            transform: translateX(-50%);
+            /* Centers it properly */
+            width: 400px;
+            height: 20vh;
+            background-color: cornflowerblue;
+            color: brown;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+            font-size: 18px;
+            font-weight: bold;
+        }cornflowerblue;
+    color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    font-size: 18px;
+    font-weight: bold;
+}.alert {
+    position: fixed;
+    /* Use fixed instead of relative if it should stay visible */
+    top: 100px;
+    /* Added px */
+    left: 50%;
+    transform: translateX(-50%);
+    /* Centers it properly */
+    width: 400px;
+    height: 20vh;
+    background-color: cornflowerblue;
+    color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    font-size: 18px;
+    font-weight: bold;
+}

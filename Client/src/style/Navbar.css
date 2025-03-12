@@ -1,0 +1,168 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+    box-shadow: rgba(111, 0, 255, 0.1) 0px 10px 15px -3px, rgba(111, 0, 255, 0.05) 0px 4px 6px -2px;
+    position: relative;
+    margin: 0 auto;
+
+    
+}
+.navbar h2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.navbar h2 img{
+    align-items: center;
+    width: 50px;
+    height: 40px;
+}
+.navbar h2 span{
+    color: blueviolet;
+}
+.navbar .menu{
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 30px;
+    font-size: medium;
+}
+.navbar ul li .navli {
+    text-decoration: none;
+    color: rgb(83, 83, 83);
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.5s ease-in-out;
+} 
+.navbar ul li .navli:hover{
+    color: blueviolet;
+    text-decoration: underline;
+}
+.navbar .loginbtn,.sidenav .loginbtn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 20px;
+}
+.navbar .loginbtn .loged,.sidenav .loginbtn .loged{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 5px;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    border-radius: 50%;
+    color: blueviolet;
+}
+.loginbtn .loged h3{
+    color: black;
+    font-size:small;
+}
+.loginbtn button{
+    border: 2px solid blueviolet;
+    background-color: white;
+    color: blueviolet;
+    font-weight:600 ;
+    border-radius: 5px;
+    height: 40px;
+    width: 80px;
+    transition: 0.5s ease-in-out;
+    cursor: pointer;
+}
+.loginbtn button:hover{
+    background-color: blueviolet;
+    color: rgb(235, 235, 235);
+
+}.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    height: 100%;
+    width: 50%;
+    z-index: 3;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    background-color: rgb(255, 255, 255);
+    transition: transform 0.3s ease-in-out;
+}
+
+.sidenav.active {
+    transform: translateX(0);
+}
+.sidenav h2{
+    margin: 20px 0;
+    text-align: center;
+    font-size: larger;
+}
+.sidenav h2 span{
+    
+    color: blueviolet;
+}
+.sidenav .icon{
+    margin: 20px;
+    cursor: pointer;
+}
+
+.sidenav ul{
+    padding: 10px ;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    margin:0 30px;
+    margin-bottom: 60px;
+}
+.sidenav ul li .navli{
+    text-decoration: none;
+    font-size: large;
+    color:rgb(49, 49, 49);
+    transition: 0.5s ease-in-out;
+}
+.sidenav ul li .navli:hover{
+    color: blueviolet;
+    text-decoration:underline;
+}
+.sidenav .loginbtn{
+    padding: 0 10px;
+    margin: 30px 5px;
+}
+@media (max-width:1000px){
+    .navbar{
+        padding: 0 10px;
+    }
+    .navbar h2{
+        font-size: 20px;
+    }
+    .navbar ul{
+        font-weight: 500px;
+    }
+}
+@media (max-width:750px){
+    .navbar{
+        padding: 0 2%;
+    }
+    .navbar ul {
+        display: none;
+    }
+    .navbar .menu {
+        display: block;
+    }
+    .navbar .loginbtn .logout{
+        display: none;
+    }
+}

@@ -1,0 +1,168 @@
+.introduction {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    height: 75vh;
+    background: linear-gradient(to bottom, #8a2be2, #191970);
+    backdrop-filter: blur(10px);
+    color: white;
+}
+.introduction .content{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 500px;
+    height: 100%;
+}
+.introduction .content .btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    margin-top: 50px;
+}
+.introduction .content .btn button{
+    display: flex;
+    align-items: center;
+    color: blueviolet;
+    justify-content: center;
+    font-size: large;
+    font-weight: 600;
+    column-gap: 10px;
+    width: 130px;
+    height: 50px;
+    border: 2px solid blueviolet;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s ease-in;
+}
+.introduction .content .btn button:hover{
+    color: white;
+    background-color: blueviolet;
+    transition: 0.5s ease-out;
+}
+
+.introduction .content h2{
+    margin-bottom: 20px;
+}
+.introduction .content ol{
+    list-style: none;
+}
+.introduction .content  h2 span{
+    color: red;
+}
+.introduction .login img{
+    height: 300px;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+    
+}
+
+.services .servicelist {
+    width: 300px;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    row-gap: 20px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.services .servicelist:hover {
+    box-shadow: rgba(89, 0, 255, 0.1) 0px 4px 16px, rgba(80, 0, 230, 0.1) 0px 8px 24px, rgba(119, 0, 255, 0.1) 0px 16px 56px;
+    transform: scale(1.05);
+    
+}
+
+.services .servicelist img {
+    height: 20vh;
+    width: 60%;
+    object-fit:fill;
+    border-radius: 20px;
+    border: 2px solid blueviolet;
+}
+
+.services .servicelist button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: rgb(111, 35, 182);
+    color: white;
+    font-size: large;
+    column-gap: 5px;
+    height: 50px;
+    width: 170px;
+    transition: 0.5s ease-in;
+}
+
+.services .servicelist button:hover{
+    background-color: rgb(132, 0, 255);
+}
+
+@media (max-width: 1000px) {
+    .introduction .content{
+    font-size:15px ;
+    max-width: 400;
+    }
+    .introduction .login{
+        max-width: 300;
+    }
+    .introduction .login img{
+        width: 100%;
+
+    } 
+    .services .servicelist {
+        width: 80%;
+        max-width: 200px;
+        height: 300px;
+        padding: 15px;
+        text-align: center;
+    }
+
+}
+@media (max-width: 700px) {
+    .introduction .login{
+        display:none;
+    }
+    .services {
+        flex-direction: column;
+        row-gap: 50px;
+        align-items: center;
+        
+    }
+    .services .servicelist {
+        width: 70%;
+        max-width: 300px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .services .servicelist img {
+        width: 150px;
+        height: auto;
+    }
+
+    .services .servicelist button {
+        width: 100%;
+        max-width: 200px;
+    }
+}
